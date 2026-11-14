@@ -724,7 +724,7 @@
             if (t >= 1) { sparks.splice(i, 1); continue; }
             const eased = t * (2 - t);
             const dist = eased * RADIUS, len = LENGTH * (1 - eased);
-            ctx.strokeStyle = `rgba(120, 190, 255, ${1 - t})`;
+            ctx.strokeStyle = `rgba(190, 140, 255, ${1 - t})`;
             ctx.lineWidth = 2;
             ctx.beginPath();
             ctx.moveTo(s.x + dist * Math.cos(s.a), s.y + dist * Math.sin(s.a));

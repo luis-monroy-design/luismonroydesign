@@ -44,10 +44,11 @@ const LIGHT = {
   text: [29, 29, 31], text2: [110, 110, 115], text3: [134, 134, 139],
   line: [0, 0, 0, 0.1], nav: [251, 251, 253, 0.72], seg: [255, 255, 255], accent: [0, 113, 227],
 };
+// Violet-black palette (same family as reactbits.dev): ink #120F17, raised #221E29, accent #A963FE.
 const DARK = {
-  bg: [8, 8, 10], surface: [30, 30, 33], tile: [22, 22, 25],
-  text: [245, 245, 247], text2: [161, 161, 166], text3: [134, 134, 139],
-  line: [255, 255, 255, 0.14], nav: [8, 8, 10, 0.72], seg: [58, 58, 60], accent: [41, 151, 255],
+  bg: [18, 15, 23], surface: [34, 30, 41], tile: [27, 24, 32],
+  text: [246, 244, 249], text2: [155, 152, 159], text3: [112, 108, 118],
+  line: [255, 255, 255, 0.08], nav: [18, 15, 23, 0.72], seg: [44, 40, 52], accent: [169, 99, 254],
 };
 const VAR = {
   bg: "--bg", surface: "--surface", tile: "--tile", text: "--text", text2: "--text-2",
@@ -262,7 +263,7 @@ function createStage() {
   const bgMat = new ShaderMaterial({
     depthWrite: false, depthTest: false, toneMapped: false,
     uniforms: {
-      uBg: { value: new Color(0x08080a) }, uTime: { value: 0 }, uMouse: { value: new Vector2() },
+      uBg: { value: new Color(0x120f17) }, uTime: { value: 0 }, uMouse: { value: new Vector2() },
       uAspect: { value: 1.6 }, uScroll: { value: 0 },
     },
     vertexShader: "varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.999,1.0); }",
@@ -280,9 +281,9 @@ function createStage() {
         float s = uScroll * 0.00004;
         float k = uAspect < 1.0 ? 0.13 : 0.16;
         vec3 c = uBg;
-        c += vec3(0.16,0.30,0.78) * blob(p, vec2(0.22+sin(t*.17)*.04, 0.66+cos(t*.13)*.04 + s) - m, 0.40) * k;
-        c += vec3(0.48,0.26,0.62) * blob(p, vec2(0.82+cos(t*.15)*.04, 0.30+sin(t*.12)*.04 - s) + m*0.6, 0.36) * k * 0.8;
-        c += vec3(0.12,0.46,0.42) * blob(p, vec2(0.56+sin(t*.11)*.05, 0.92+cos(t*.16)*.03) - m*0.4, 0.30) * k * 0.6;
+        c += vec3(0.40,0.22,0.86) * blob(p, vec2(0.22+sin(t*.17)*.04, 0.66+cos(t*.13)*.04 + s) - m, 0.40) * k;
+        c += vec3(0.66,0.39,1.00) * blob(p, vec2(0.82+cos(t*.15)*.04, 0.30+sin(t*.12)*.04 - s) + m*0.6, 0.36) * k * 0.8;
+        c += vec3(0.30,0.18,0.62) * blob(p, vec2(0.56+sin(t*.11)*.05, 0.92+cos(t*.16)*.03) - m*0.4, 0.30) * k * 0.6;
         c += (hash(gl_FragCoord.xy) - 0.5) / 255.0;
         gl_FragColor = vec4(c, 1.0);
       }`,
