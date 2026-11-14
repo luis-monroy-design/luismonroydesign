@@ -1232,3 +1232,145 @@ html.stage-carousel .case-cover-img { transition: none; }
   .work-body { transition: none; }
   .pv-cursor { display: none; }
 }
+
+/* ==========================================================================
+   Spacing system: one container, one gutter, one section rhythm.
+   ========================================================================== */
+:root {
+  --container: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section-y: clamp(80px, 10vw, 136px);
+  --card-gap: clamp(14px, 1.8vw, 24px);
+  --radius-media: 16px;
+}
+section { max-width: calc(var(--container) + var(--gutter) * 2); padding: var(--section-y) var(--gutter); }
+.hero { max-width: calc(var(--container) + var(--gutter) * 2); padding: clamp(112px, 12vw, 156px) var(--gutter) clamp(56px, 6vw, 88px); }
+.nav-container { max-width: calc(var(--container) + var(--gutter) * 2); padding-left: var(--gutter); padding-right: var(--gutter); }
+.section-header { margin-bottom: clamp(32px, 4vw, 56px); }
+.cases-head { max-width: calc(var(--container) + var(--gutter) * 2); padding: 0 var(--gutter); }
+.case-studies-grid, .builder-grid, .caps-grid { gap: var(--card-gap); }
+.hero-work { gap: 12px; }
+.case-cover-container { border-radius: var(--radius-media); }
+footer { padding: var(--section-y) var(--gutter) 32px; }
+.contact-wrapper, .footer-bottom { max-width: var(--container); }
+
+/* ==========================================================================
+   Interactions ported from React Bits (reactbits.dev, MIT + Commons Clause)
+   to plain CSS/JS: Spotlight Card, Tilted Card, Glare Hover, Star Border,
+   Magnet, Shiny Text, Blur Text, Click Spark and a Pill Nav-style indicator.
+   ========================================================================== */
+@property --rb-o { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+/* Spotlight Card: soft light under the pointer + a lit edge that wakes up near it */
+.rb-spot { position: relative; isolation: isolate; transition: --rb-o 420ms var(--ease); }
+.rb-spot::before,
+.rb-spot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--rb-o);
+}
+.rb-spot::before {
+  z-index: -1;
+  background: radial-gradient(var(--rb-size, 320px) circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.075), transparent 72%);
+}
+.rb-spot::after {
+  z-index: 2;
+  padding: 1px;
+  background: radial-gradient(calc(var(--rb-size, 320px) * 0.6) circle at var(--mx, 50%) var(--my, 50%), rgba(120, 190, 255, 0.95), rgba(255, 255, 255, 0.18) 45%, transparent 75%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+/* Timeline rows keep their straight dividers: only the light layer is rounded and bleeds past the row */
+.company-timeline > .company-card.rb-spot::before { inset: 4px -20px; border-radius: var(--radius-lg); }
+.company-timeline > .company-card.rb-spot::after { display: none; }
+
+/* Tilted Card + Glare Hover on project covers */
+.case-cover-container { position: relative; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 600ms var(--ease); will-change: transform; }
+.case-cover-container.is-tilting { transition: transform 120ms linear; }
+.case-cover-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(-45deg, transparent 60%, rgba(255, 255, 255, 0.28) 70%, transparent 80%);
+  background-size: 250% 250%;
+  background-position: -100% -100%;
+  transition: background-position 800ms ease;
+}
+.case-card:hover .case-cover-container::after { background-position: 100% 100%; }
+.case-card:hover .case-cover-img { transform: scale(1.04); }
+
+/* Star Border on the primary call to action */
+.rb-star { position: relative; overflow: hidden; isolation: isolate; }
+.rb-star::after { content: ""; position: absolute; inset: 1.5px; z-index: 0; border-radius: inherit; background: inherit; }
+.rb-star > * { position: relative; z-index: 1; }
+.rb-star > .rb-star-b,
+.rb-star > .rb-star-t {
+  position: absolute;
+  z-index: 0;
+  width: 300%;
+  height: 50%;
+  border-radius: 50%;
+  opacity: 0.8;
+  background: radial-gradient(circle, #fff, transparent 10%);
+  pointer-events: none;
+}
+.rb-star > .rb-star-b { right: -250%; bottom: -12px; animation: rb-star-bottom 5s linear infinite alternate; }
+.rb-star > .rb-star-t { left: -250%; top: -10px; animation: rb-star-top 5s linear infinite alternate; }
+@keyframes rb-star-bottom { 0% { transform: translateX(0); opacity: 1; } 100% { transform: translateX(-100%); opacity: 0; } }
+@keyframes rb-star-top { 0% { transform: translateX(0); opacity: 1; } 100% { transform: translateX(100%); opacity: 0; } }
+
+/* Magnet */
+.rb-magnet { transition: transform 450ms var(--ease); will-change: transform; }
+.rb-magnet.is-pulled { transition: transform 150ms ease-out; }
+
+/* Shiny Text */
+.rb-shiny {
+  background: linear-gradient(110deg, var(--text-2) 40%, #fff 50%, var(--text-2) 60%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rb-shine 4.5s linear infinite;
+}
+@keyframes rb-shine { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+
+/* Blur Text: titles arrive word by word */
+.rb-word { display: inline-block; white-space: pre; }
+.rb-blur .rb-word { opacity: 0; filter: blur(10px); transform: translateY(-14px); }
+.rb-blur.rb-in .rb-word { animation: rb-blur-in 700ms var(--ease) forwards; animation-delay: calc(var(--i) * 70ms); }
+.rb-blur.rb-done .rb-word { opacity: 1; filter: none; transform: none; animation: none; }
+@keyframes rb-blur-in {
+  50% { opacity: 0.6; filter: blur(4px); transform: translateY(3px); }
+  100% { opacity: 1; filter: blur(0); transform: none; }
+}
+
+/* Pill Nav-style sliding indicator for the project filters */
+.case-filters { position: relative; isolation: isolate; }
+.case-filters .rb-pill {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: 980px;
+  background: var(--seg-active);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+  transition: transform 450ms var(--ease), width 450ms var(--ease), height 450ms var(--ease);
+  pointer-events: none;
+}
+.case-filters.has-pill .filter-chip.active { background: transparent; box-shadow: none; }
+
+/* Click Spark */
+.rb-sparks { position: fixed; inset: 0; z-index: 9999; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-star > .rb-star-b, .rb-star > .rb-star-t, .rb-shiny { animation: none; }
+  .rb-shiny { -webkit-text-fill-color: currentColor; background: none; }
+  .rb-blur .rb-word { opacity: 1; filter: none; transform: none; }
+  .case-cover-container { transform: none; }
+}

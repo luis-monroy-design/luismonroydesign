@@ -570,4 +570,174 @@
       });
       play(root.querySelector('.work-card.is-open') || cards[0]);
     })();
+
+    // Interactions ported from React Bits (reactbits.dev): Spotlight Card, Tilted Card,
+    // Star Border, Magnet, Shiny Text, Blur Text, Click Spark and a Pill Nav-style indicator.
+    (function initializeReactBitsPorts() {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      // Spotlight Card: light follows the pointer and wakes up within PROXIMITY px of a card.
+      const PROXIMITY = 80;
+      const spots = Array.from(document.querySelectorAll('.work-card, .case-card, .builder-card, .caps-card, .company-timeline > .company-card'));
+      spots.forEach((el) => el.classList.add('rb-spot'));
+      if (finePointer && !reduced) {
+        const onScreen = new Set();
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => (e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target)));
+        });
+        spots.forEach((el) => io.observe(el));
+        let px = -9999, py = -9999, queued = false;
+        const paint = () => {
+          queued = false;
+          onScreen.forEach((el) => {
+            const r = el.getBoundingClientRect();
+            const dx = Math.max(r.left - px, 0, px - r.right);
+            const dy = Math.max(r.top - py, 0, py - r.bottom);
+            const near = Math.max(0, 1 - Math.hypot(dx, dy) / PROXIMITY);
+            el.style.setProperty('--mx', `${(px - r.left).toFixed(0)}px`);
+            el.style.setProperty('--my', `${(py - r.top).toFixed(0)}px`);
+            el.style.setProperty('--rb-o', near.toFixed(3));
+          });
+        };
+        const queue = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
+        window.addEventListener('pointermove', (e) => { px = e.clientX; py = e.clientY; queue(); }, { passive: true });
+        window.addEventListener('scroll', queue, { passive: true });
+        document.addEventListener('pointerleave', () => { px = py = -9999; queue(); });
+      }
+
+      // Tilted Card: the project cover leans toward the pointer (max 8deg).
+      if (finePointer && !reduced) {
+        document.querySelectorAll('.case-card').forEach((card) => {
+          const cover = card.querySelector('.case-cover-container');
+          if (!cover) return;
+          card.addEventListener('pointermove', (e) => {
+            const r = cover.getBoundingClientRect();
+            const nx = (e.clientX - r.left) / r.width - 0.5;
+            const ny = (e.clientY - r.top) / r.height - 0.5;
+            cover.classList.add('is-tilting');
+            cover.style.setProperty('--ry', `${(nx * 16).toFixed(2)}deg`);
+            cover.style.setProperty('--rx', `${(-ny * 16).toFixed(2)}deg`);
+          });
+          card.addEventListener('pointerleave', () => {
+            cover.classList.remove('is-tilting');
+            cover.style.setProperty('--rx', '0deg');
+            cover.style.setProperty('--ry', '0deg');
+          });
+        });
+      }
+
+      // Star Border on the main calls to action.
+      document.querySelectorAll('.hero-actions .btn-primary, .contact-links > .btn-primary').forEach((btn) => {
+        btn.classList.add('rb-star');
+        for (const cls of ['rb-star-b', 'rb-star-t']) {
+          const s = document.createElement('span');
+          s.className = cls;
+          s.setAttribute('aria-hidden', 'true');
+          btn.prepend(s);
+        }
+      });
+
+      // Magnet: buttons drift toward a nearby pointer.
+      if (finePointer && !reduced) {
+        const PADDING = 40, STRENGTH = 4;
+        document.querySelectorAll('.hero-actions .btn-primary, .contact-links > .btn-primary, .nav-cv-btn').forEach((btn) => {
+          btn.classList.add('rb-magnet');
+          window.addEventListener('pointermove', (e) => {
+            const r = btn.getBoundingClientRect();
+            const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+            const inside = Math.abs(e.clientX - cx) < r.width / 2 + PADDING && Math.abs(e.clientY - cy) < r.height / 2 + PADDING;
+            btn.classList.toggle('is-pulled', inside);
+            btn.style.transform = inside ? `translate3d(${((e.clientX - cx) / STRENGTH).toFixed(1)}px, ${((e.clientY - cy) / STRENGTH).toFixed(1)}px, 0)` : '';
+          }, { passive: true });
+        });
+      }
+
+      // Shiny Text on the availability status.
+      document.querySelector('.status-pill [data-i18n="hero.status"]')?.classList.add('rb-shiny');
+
+      // Blur Text: split titles into words; re-split after a language switch.
+      const titles = Array.from(document.querySelectorAll('.section-title, .contact-heading'));
+      const split = (el) => {
+        const words = el.textContent.trim().split(/\s+/);
+        el.setAttribute('aria-label', words.join(' '));
+        const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+        el.innerHTML = words.map((w, i) => `<span class="rb-word" aria-hidden="true" style="--i:${i}">${esc(w)}${i < words.length - 1 ? ' ' : ''}</span>`).join('');
+      };
+      titles.forEach((el) => { split(el); if (!reduced) el.classList.add('rb-blur'); });
+      if (!reduced && 'IntersectionObserver' in window) {
+        const tio = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (!e.isIntersecting) return;
+            e.target.classList.add('rb-in');
+            tio.unobserve(e.target);
+            setTimeout(() => e.target.classList.add('rb-done'), 700 + 70 * e.target.querySelectorAll('.rb-word').length);
+          });
+        }, { threshold: 0.4 });
+        titles.forEach((el) => tio.observe(el));
+      }
+      window.addEventListener('lm:lang', () => titles.forEach((el) => { split(el); el.classList.add('rb-done'); }));
+
+      // Pill Nav-style indicator behind the active project filter.
+      const filters = document.querySelector('.case-filters');
+      if (filters) {
+        const pill = document.createElement('span');
+        pill.className = 'rb-pill';
+        pill.setAttribute('aria-hidden', 'true');
+        filters.prepend(pill);
+        filters.classList.add('has-pill');
+        const move = () => {
+          const active = filters.querySelector('.filter-chip.active');
+          if (!active) return;
+          pill.style.width = `${active.offsetWidth}px`;
+          pill.style.height = `${active.offsetHeight}px`;
+          pill.style.transform = `translate(${active.offsetLeft}px, ${active.offsetTop}px)`;
+        };
+        filters.addEventListener('click', () => requestAnimationFrame(move));
+        window.addEventListener('resize', move);
+        window.addEventListener('lm:lang', () => requestAnimationFrame(move));
+        move();
+      }
+
+      // Click Spark: short rays where the visitor clicks.
+      if (!reduced) {
+        const canvas = document.createElement('canvas');
+        canvas.className = 'rb-sparks';
+        canvas.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(canvas);
+        const ctx = canvas.getContext('2d');
+        const sparks = [];
+        let running = false;
+        const size = () => {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = innerWidth * dpr; canvas.height = innerHeight * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        size();
+        window.addEventListener('resize', size);
+        const DURATION = 420, RADIUS = 18, LENGTH = 9;
+        const frame = (now) => {
+          ctx.clearRect(0, 0, innerWidth, innerHeight);
+          for (let i = sparks.length - 1; i >= 0; i--) {
+            const s = sparks[i];
+            const t = (now - s.start) / DURATION;
+            if (t >= 1) { sparks.splice(i, 1); continue; }
+            const eased = t * (2 - t);
+            const dist = eased * RADIUS, len = LENGTH * (1 - eased);
+            ctx.strokeStyle = `rgba(120, 190, 255, ${1 - t})`;
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(s.x + dist * Math.cos(s.a), s.y + dist * Math.sin(s.a));
+            ctx.lineTo(s.x + (dist + len) * Math.cos(s.a), s.y + (dist + len) * Math.sin(s.a));
+            ctx.stroke();
+          }
+          if (sparks.length) requestAnimationFrame(frame); else running = false;
+        };
+        document.addEventListener('click', (e) => {
+          const now = performance.now();
+          for (let i = 0; i < 8; i++) sparks.push({ x: e.clientX, y: e.clientY, a: (Math.PI * 2 * i) / 8, start: now });
+          if (!running) { running = true; requestAnimationFrame(frame); }
+        });
+      }
+    })();
 })();
