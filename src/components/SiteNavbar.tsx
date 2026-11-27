@@ -1,3 +1,4 @@
+import { useRouterState } from "@tanstack/react-router";
 import { CV_URLS, useLang } from "../lib/lang";
 
 const labels = {
@@ -5,6 +6,7 @@ const labels = {
     experience: "Experience",
     builder: "Builder",
     cases: "Case Studies",
+    productDesign: "Product Design",
     profile: "Profile",
     capabilities: "Capabilities",
     contact: "Contact",
@@ -14,6 +16,7 @@ const labels = {
     experience: "Experiencia",
     builder: "Builder",
     cases: "Casos de Estudio",
+    productDesign: "Product Design",
     profile: "Perfil",
     capabilities: "Capacidades",
     contact: "Contacto",
@@ -24,6 +27,7 @@ const labels = {
 export function SiteNavbar() {
   const [lang, setLanguage] = useLang();
   const t = labels[lang];
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   return (
     <header className="navbar">
@@ -36,6 +40,14 @@ export function SiteNavbar() {
           <li>
             <a href="/#cases" className="nav-link">
               {t.cases}
+            </a>
+          </li>
+          <li>
+            <a
+              href="/product-design"
+              className={`nav-link${pathname === "/product-design" ? " active" : ""}`}
+            >
+              {t.productDesign}
             </a>
           </li>
           <li>

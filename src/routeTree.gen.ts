@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as IWannaTravelRouteImport } from './routes/i-wanna-travel'
 import { Route as MicrositiosRouteImport } from './routes/micrositios'
+import { Route as ProductDesignRouteImport } from './routes/product-design'
 import { Route as RentekRouteImport } from './routes/rentek'
 import { Route as SeosEnergyRouteImport } from './routes/seos-energy'
 import { Route as UnalRouteImport } from './routes/unal'
@@ -32,6 +33,11 @@ const IWannaTravelRoute = IWannaTravelRouteImport.update({
 const MicrositiosRoute = MicrositiosRouteImport.update({
   id: '/micrositios',
   path: '/micrositios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductDesignRoute = ProductDesignRouteImport.update({
+  id: '/product-design',
+  path: '/product-design',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RentekRoute = RentekRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/i-wanna-travel': typeof IWannaTravelRoute
   '/micrositios': typeof MicrositiosRoute
+  '/product-design': typeof ProductDesignRoute
   '/rentek': typeof RentekRoute
   '/seos-energy': typeof SeosEnergyRoute
   '/unal': typeof UnalRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/i-wanna-travel': typeof IWannaTravelRoute
   '/micrositios': typeof MicrositiosRoute
+  '/product-design': typeof ProductDesignRoute
   '/rentek': typeof RentekRoute
   '/seos-energy': typeof SeosEnergyRoute
   '/unal': typeof UnalRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/i-wanna-travel': typeof IWannaTravelRoute
   '/micrositios': typeof MicrositiosRoute
+  '/product-design': typeof ProductDesignRoute
   '/rentek': typeof RentekRoute
   '/seos-energy': typeof SeosEnergyRoute
   '/unal': typeof UnalRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/i-wanna-travel'
     | '/micrositios'
+    | '/product-design'
     | '/rentek'
     | '/seos-energy'
     | '/unal'
@@ -116,6 +126,7 @@ export interface FileRouteTypes {
     | '/'
     | '/i-wanna-travel'
     | '/micrositios'
+    | '/product-design'
     | '/rentek'
     | '/seos-energy'
     | '/unal'
@@ -127,6 +138,7 @@ export interface FileRouteTypes {
     | '/'
     | '/i-wanna-travel'
     | '/micrositios'
+    | '/product-design'
     | '/rentek'
     | '/seos-energy'
     | '/unal'
@@ -139,6 +151,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   IWannaTravelRoute: typeof IWannaTravelRoute
   MicrositiosRoute: typeof MicrositiosRoute
+  ProductDesignRoute: typeof ProductDesignRoute
   RentekRoute: typeof RentekRoute
   SeosEnergyRoute: typeof SeosEnergyRoute
   UnalRoute: typeof UnalRoute
@@ -168,6 +181,13 @@ declare module '@tanstack/react-router' {
       path: '/micrositios'
       fullPath: '/micrositios'
       preLoaderRoute: typeof MicrositiosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/product-design': {
+      id: '/product-design'
+      path: '/product-design'
+      fullPath: '/product-design'
+      preLoaderRoute: typeof ProductDesignRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/rentek': {
@@ -219,6 +239,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   IWannaTravelRoute: IWannaTravelRoute,
   MicrositiosRoute: MicrositiosRoute,
+  ProductDesignRoute: ProductDesignRoute,
   RentekRoute: RentekRoute,
   SeosEnergyRoute: SeosEnergyRoute,
   UnalRoute: UnalRoute,

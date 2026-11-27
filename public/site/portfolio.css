@@ -1498,6 +1498,16 @@ html.stage-carousel .case-card { background: #1b1820; box-shadow: var(--card-hi)
   filter: blur(30px);
 }
 
+/* Nav labels never wrap; the menu tightens before it collapses at 960px */
+.nav-link, .nav-cv-btn, .brand-logo { white-space: nowrap; }
+@media (max-width: 1360px) { .nav-menu { gap: 18px; } .nav-link { font-size: 13px; } }
+@media (max-width: 1120px) { .nav-menu { gap: 12px; } .nav-actions .nav-cv-btn { display: none; } }
+
+.pv-ux + .work-links { padding-top: 2px; }
+.work-links a.work-link-primary { background: rgba(169, 99, 254, 0.16); color: var(--text); box-shadow: inset 0 0 0 1px rgba(169, 99, 254, 0.35); }
+.work-links a.work-link-primary::after { content: " \2192"; color: var(--accent); }
+.work-links a.work-link-primary:hover { background: rgba(169, 99, 254, 0.26); }
+
 /* React Bits ports recoloured to the violet accent */
 .rb-spot::after { background: radial-gradient(calc(var(--rb-size, 320px) * 0.6) circle at var(--mx, 50%) var(--my, 50%), rgba(190, 140, 255, 0.95), rgba(255, 255, 255, 0.16) 45%, transparent 75%); }
 

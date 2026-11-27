@@ -7,6 +7,8 @@
         "nav.profile": "Profile",
         "nav.capabilities": "Capabilities",
         "nav.cases": "Case Studies",
+        "nav.pd": "Product Design",
+        "work.pdLink": "See my design process",
         "nav.contact": "Contact",
 
         "hero.status": "Available for new opportunities — Bogotá, CO (Remote)",
@@ -156,6 +158,8 @@
         "nav.profile": "Perfil",
         "nav.capabilities": "Capacidades",
         "nav.cases": "Casos de Estudio",
+        "nav.pd": "Product Design",
+        "work.pdLink": "Ver mi proceso de diseño",
         "nav.contact": "Contacto",
 
         "hero.status": "Disponible para nuevas oportunidades — Bogotá, CO (Remoto)",
