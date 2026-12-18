@@ -1,1 +1,1144 @@
-placeholder
+
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">Luis Monroy</a>
+
+      <ul class="nav-menu">
+        <li><a href="#cases" class="nav-link" data-i18n="nav.cases">Case Studies</a></li>
+        <li><a href="/product-design" class="nav-link" data-i18n="nav.pd">Product Design</a></li>
+        <li><a href="#builder" class="nav-link" data-i18n="nav.builder">Builder</a></li>
+        <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#profile" class="nav-link" data-i18n="nav.profile">Profile</a></li>
+        <li><a href="#capabilities" class="nav-link" data-i18n="nav.capabilities">Capabilities</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="/site/cv/CV_Luis-Monroy_EN_PD-2026.pdf" id="cvDownloadNav" download class="btn-primary cv-btn nav-cv-btn">
+          <span data-i18n="contact.cv">Download CV</span>
+        </a>
+        <!-- Language Toggle (Default: English) -->
+        <div class="lang-switcher" id="langToggle">
+          <button class="lang-btn active" id="btn-en">EN</button>
+          <button class="lang-btn" id="btn-es">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        <span data-i18n="hero.status">Available for new opportunities — Bogotá, CO (Remote)</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="gradient-text">Luis Monroy</span>
+      </h1>
+
+      <div class="hero-subtitle-tag" data-i18n="hero.role">Product Designer & UX/UI Designer</div>
+
+      <p class="hero-subtitle" data-i18n="hero.subtitle">
+        Digital Product & UX/UI Designer with 4+ years of experience blending user research, interface prototyping, data-driven iterations, and modern tech workflows (Vibe Coding + AI) to scale digital products.
+      </p>
+
+      <button type="button" class="hero-intro-btn" id="introOpen" aria-haspopup="dialog" aria-controls="introDialog">
+        <span class="play" aria-hidden="true"></span>
+        <span data-i18n="intro.cta">Watch intro</span>
+        <span class="dur">0:46</span>
+      </button>
+
+      <div class="hero-actions">
+        <a href="#cases" class="btn-primary">
+          <i data-lucide="layout-grid"></i>
+          <span data-i18n="hero.btnExplore">Explore Projects</span>
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <i data-lucide="mail"></i>
+          <span data-i18n="hero.btnContact">Get In Touch</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- What I build: three cards that open on hover/focus/tap and play an animated preview -->
+    <div class="hero-work hero-card" id="heroWork">
+
+      <article class="work-card is-open" data-card="web" tabindex="0" aria-expanded="true">
+        <header class="work-head">
+          <span class="work-icon"><i data-lucide="globe"></i></span>
+          <h2 data-i18n="work.web">Web Development</h2>
+          <span class="work-count">8</span>
+        </header>
+        <div class="work-body"><div class="work-inner">
+          <div class="work-preview pv-web" aria-hidden="true">
+            <div class="pv-browser">
+              <div class="pv-bar"><i></i><i></i><i></i>
+                <div class="pv-url">
+                  <span style="--s:0">f6construcciones.com</span><span style="--s:1">…/websites/rentek</span><span style="--s:2">…/websites/seos-energy</span><span style="--s:3">belveragency.com/hacerk</span><span style="--s:4">belveragency.com</span><span style="--s:5">belveragency.com/harmonisystems</span><span style="--s:6">cliqinfluence.com</span><span style="--s:7">…/websites/unicol-mayor</span>
+                </div>
+              </div>
+              <div class="pv-screens">
+                <img style="--s:0" src="/site/img/f6-construcciones.jpg" alt="" loading="lazy">
+                <img style="--s:1" src="/site/img/web-rentek.jpg" alt="" loading="lazy">
+                <img style="--s:2" src="/site/img/web-seos.jpg" alt="" loading="lazy">
+                <img style="--s:3" src="/site/img/hacerk.jpg" alt="" loading="lazy">
+                <img style="--s:4" src="/site/img/belver-agency.jpg" alt="" loading="lazy">
+                <img style="--s:5" src="/site/img/harmoni-systems.jpg" alt="" loading="lazy">
+                <img style="--s:6" src="/site/img/cliq-influence.jpg" alt="" loading="lazy">
+                <img style="--s:7" src="/site/img/web-unicol.jpg" alt="" loading="lazy">
+              </div>
+              <div class="pv-cursor"></div>
+            </div>
+          </div>
+          <ul class="work-links">
+            <li><a href="https://f6construcciones.com/" target="_blank" rel="noopener noreferrer">F6 Construcciones</a></li>
+            <li><a href="/websites/rentek">Rentek</a></li>
+            <li><a href="/websites/seos-energy">SEOS Energy</a></li>
+            <li><a href="https://belveragency.com/hacerk/" target="_blank" rel="noopener noreferrer">HacerK</a></li>
+            <li><a href="https://belveragency.com/" target="_blank" rel="noopener noreferrer">Belver Agency</a></li>
+            <li><a href="https://belveragency.com/harmonisystems/" target="_blank" rel="noopener noreferrer">Harmoni Systems</a></li>
+            <li><a href="https://cliqinfluence.com/" target="_blank" rel="noopener noreferrer">CLIQ</a></li>
+            <li><a href="/websites/unicol-mayor">UNICOL MAYOR</a></li>
+          </ul>
+        </div></div>
+      </article>
+
+      <article class="work-card" data-card="ux" tabindex="0" aria-expanded="false">
+        <header class="work-head">
+          <span class="work-icon"><i data-lucide="pen-tool"></i></span>
+          <h2>UX/UI &amp; Product Design</h2>
+          <span class="work-count">6</span>
+        </header>
+        <div class="work-body"><div class="work-inner">
+          <div class="work-preview pv-ux" aria-hidden="true">
+            <!-- 1. Sitemap -->
+            <div class="pv-scene" style="--s:0">
+              <div class="ux-map">
+                <b class="n0">Home</b>
+                <div class="ux-map-row"><b style="--d:1">Programas</b><b style="--d:2">Admisiones</b><b style="--d:3">Institución</b></div>
+                <div class="ux-map-row sm"><b style="--d:4"></b><b style="--d:4"></b><b style="--d:5"></b><b style="--d:5"></b><b style="--d:6"></b><b style="--d:6"></b></div>
+              </div>
+            </div>
+            <!-- 2. Card sorting -->
+            <div class="pv-scene" style="--s:1">
+              <div class="ux-sort">
+                <div class="ux-col"><span>Renting</span><b style="--d:1;--x:150px;--y:40px">Computadores</b><b style="--d:2;--x:120px;--y:-10px">Celulares</b><b style="--d:3;--x:170px;--y:-40px">Maquinaria</b></div>
+                <div class="ux-col"><span>Crédito</span><b style="--d:2;--x:-140px;--y:30px">Capital de trabajo</b><b style="--d:3;--x:-170px;--y:-6px">Vehículos</b><b style="--d:4;--x:-120px;--y:-40px">Libre inversión</b></div>
+              </div>
+            </div>
+            <!-- 3. A/B testing -->
+            <div class="pv-scene" style="--s:2">
+              <div class="ux-ab">
+                <div class="ux-variant"><em>A</em><i></i><i></i><i class="cta"></i><div class="ux-meter"><span style="--w:38%"></span></div><small>3.8%</small></div>
+                <div class="ux-variant win"><em>B</em><i class="hero"></i><i class="cta"></i><i></i><div class="ux-meter"><span style="--w:72%"></span></div><small>7.2%</small></div>
+              </div>
+            </div>
+            <!-- 4. Prototyping: low, mid, high fidelity -->
+            <div class="pv-scene" style="--s:3">
+              <div class="ux-fid">
+                <div class="ux-phone">
+                  <div class="fid lo"><i></i><i></i><i></i><i></i></div>
+                  <div class="fid mid"><i></i><i></i><i></i><i></i></div>
+                  <div class="fid hi"><div class="hi-top">Simula tu arrendamiento</div><i></i><i></i><i class="cta"></i></div>
+                </div>
+                <div class="ux-fid-steps"><span class="s1">Low</span><span class="s2">Mid</span><span class="s3">High</span></div>
+              </div>
+            </div>
+            <!-- 5. Design system -->
+            <div class="pv-scene" style="--s:4">
+              <div class="ux-ds">
+                <div class="ux-swatches"><i style="--c:#071a3d;--d:1"></i><i style="--c:#19c3c3;--d:2"></i><i style="--c:#ffc93c;--d:3"></i><i style="--c:#e8f7f4;--d:4"></i></div>
+                <div class="ux-type" style="--d:3"><b>Aa</b><span>Display 48<br>Body 16</span></div>
+                <div class="ux-comps"><i class="btn" style="--d:4"></i><i class="btn ghost" style="--d:5"></i><i class="input" style="--d:5"></i><i class="toggle" style="--d:6"></i></div>
+              </div>
+            </div>
+            <!-- 6. Handoff -->
+            <div class="pv-scene" style="--s:5">
+              <div class="ux-hand">
+                <div class="ux-spec"><div class="ux-btn-spec">Simular</div><span class="red w">160</span><span class="red h">48</span></div>
+                <pre class="ux-code"><span style="--d:1">.btn {</span><span style="--d:2">  height: 48px;</span><span style="--d:3">  radius: 12px;</span><span style="--d:4">  bg: var(--sun);</span><span style="--d:5">}</span></pre>
+              </div>
+            </div>
+            <div class="pv-labels">
+              <span style="--s:0">Sitemap <em>UNICOL MAYOR</em></span>
+              <span style="--s:1">Card sorting <em>Rentek</em></span>
+              <span style="--s:2">A/B testing <em>SEOS Energy</em></span>
+              <span style="--s:3"><span data-i18n="work.proto">Prototyping</span> <em>Rentek</em></span>
+              <span style="--s:4">Design system <em>SEOS Studio</em></span>
+              <span style="--s:5">Handoff <em>Belver Agency</em></span>
+            </div>
+          </div>
+          <ul class="work-links">
+            <li><a href="/product-design" class="work-link-primary" data-i18n="work.pdLink">See my design process</a></li>
+          </ul>
+        </div></div>
+      </article>
+
+      <article class="work-card" data-card="backend" tabindex="0" aria-expanded="false">
+        <header class="work-head">
+          <span class="work-icon"><i data-lucide="workflow"></i></span>
+          <h2 data-i18n="work.backend">Backend &amp; Integrations</h2>
+          <span class="work-count">5</span>
+        </header>
+        <div class="work-body"><div class="work-inner">
+          <div class="work-preview pv-be" aria-hidden="true">
+            <!-- 1. WhatsApp chatbot -->
+            <div class="pv-scene" style="--s:0">
+              <div class="be-wa">
+                <div class="be-wa-top"><i></i>SEOS Energy</div>
+                <p class="in" style="--d:1">¿Cuánto pagas de luz al mes?</p>
+                <p class="out" style="--d:2">$420.000</p>
+                <p class="in" style="--d:3">Ahorras ~$336.000 al mes ☀️</p>
+              </div>
+            </div>
+            <!-- 2. Database -->
+            <div class="pv-scene" style="--s:1">
+              <div class="be-db">
+                <svg viewBox="0 0 300 170" preserveAspectRatio="none"><path d="M96 40 H124"/><path d="M216 44 C236 44 236 30 244 30"/><path d="M216 84 C236 84 236 120 244 120"/><path d="M50 82 V132 H124"/></svg>
+                <div class="tbl t1" style="--d:1"><b>proyectos</b><i></i><i></i><i></i></div>
+                <div class="tbl t2" style="--d:2"><b>apu</b><i></i><i></i><i></i><i></i></div>
+                <div class="tbl t3" style="--d:3"><b>insumos</b><i></i><i></i></div>
+                <div class="tbl t4" style="--d:3"><b>cotizaciones</b><i></i><i></i></div>
+                <div class="tbl t5" style="--d:4"><b>clientes</b><i></i><i></i></div>
+              </div>
+            </div>
+            <!-- 3. CRM sync -->
+            <div class="pv-scene" style="--s:2">
+              <div class="be-crm">
+                <span class="line l1"></span><span class="line l2"></span><span class="line l3"></span>
+                <div class="hub">API</div>
+                <div class="crm c1">monday</div><div class="crm c2">HighLevel</div><div class="crm c3">HubSpot</div>
+                <i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i>
+              </div>
+            </div>
+            <!-- 4. n8n data transformations -->
+            <div class="pv-scene" style="--s:3">
+              <div class="be-flow">
+                <div class="node" style="--d:1"><i data-lucide="image"></i><span>Img → Text</span></div>
+                <div class="node" style="--d:2"><i data-lucide="audio-lines"></i><span>Text → Voice</span></div>
+                <div class="node" style="--d:3"><i data-lucide="file-json"></i><span>PDF → JSON</span></div>
+                <i class="pulse"></i>
+              </div>
+            </div>
+            <!-- 5. AI agents -->
+            <div class="pv-scene" style="--s:4">
+              <div class="be-ai">
+                <div class="model gpt">GPT</div>
+                <div class="agent"><i data-lucide="bot"></i></div>
+                <div class="model gem">Gemini</div>
+                <div class="stream"><i style="--d:1;--w:90%"></i><i style="--d:2;--w:70%"></i><i style="--d:3;--w:82%"></i><i style="--d:4;--w:50%"></i></div>
+              </div>
+            </div>
+            <div class="pv-labels">
+              <span style="--s:0"><span data-i18n="work.chatbot">WhatsApp chatbot</span> <em>SEOS Energy</em></span>
+              <span style="--s:1"><span data-i18n="work.db">Databases</span> <em>APU · F6 / SEOS Studio</em></span>
+              <span style="--s:2">CRM <em>Monday · GoHighLevel · HubSpot</em></span>
+              <span style="--s:3"><span data-i18n="work.n8n">n8n automations</span></span>
+              <span style="--s:4"><span data-i18n="work.agents">AI agents</span> <em>GPT · Gemini</em></span>
+            </div>
+          </div>
+        </div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Companies Infinite Marquee Banner -->
+  <div class="marquee-banner">
+    <div class="marquee-label" data-i18n="hero.marqueeTag">Teams and companies I've worked with</div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <div class="logo-item logo-item-brand"><img src="/site/img/belver-mark.svg" alt="" class="logo-img brand-mark"><span>BELVER Agency</span></div>
+        <div class="logo-item"><img src="/__l5e/assets-v1/73eb665d-bce8-4364-a6b5-4e165e57091b/Logo_MS.svg" alt="Micrositios S.A.S." class="logo-img" loading="lazy"></div>
+        <div class="logo-item"><img src="/__l5e/assets-v1/e8234cb6-d85b-4a25-b401-1c70c13809ec/Logo_SEOS.svg" alt="SEOS Energy" class="logo-img" loading="lazy"></div>
+        <div class="logo-item"><img src="/__l5e/assets-v1/82bf9a32-2974-486b-9f32-1a37bd9c58b6/Logo_RT.svg" alt="Rentek" class="logo-img" loading="lazy"></div>
+        <div class="logo-item"><img src="/__l5e/assets-v1/b541f544-0665-481a-90f7-149e7d213fb7/Logo_UNAL.svg" alt="Universidad Nacional de Colombia" class="logo-img" loading="lazy"></div>
+        <div class="logo-item"><img src="/__l5e/assets-v1/c89417ae-8166-4831-bea8-8740bc208dae/Logo_IWT.svg" alt="I Wanna Travel" class="logo-img" loading="lazy"></div>
+
+        <div class="logo-item logo-item-brand" aria-hidden="true"><img src="/site/img/belver-mark.svg" alt="" class="logo-img brand-mark"><span>BELVER Agency</span></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/73eb665d-bce8-4364-a6b5-4e165e57091b/Logo_MS.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/e8234cb6-d85b-4a25-b401-1c70c13809ec/Logo_SEOS.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/82bf9a32-2974-486b-9f32-1a37bd9c58b6/Logo_RT.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/b541f544-0665-481a-90f7-149e7d213fb7/Logo_UNAL.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/c89417ae-8166-4831-bea8-8740bc208dae/Logo_IWT.svg" alt="" class="logo-img" loading="lazy"></div>
+
+        <div class="logo-item logo-item-brand" aria-hidden="true"><img src="/site/img/belver-mark.svg" alt="" class="logo-img brand-mark"><span>BELVER Agency</span></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/73eb665d-bce8-4364-a6b5-4e165e57091b/Logo_MS.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/e8234cb6-d85b-4a25-b401-1c70c13809ec/Logo_SEOS.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/82bf9a32-2974-486b-9f32-1a37bd9c58b6/Logo_RT.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/b541f544-0665-481a-90f7-149e7d213fb7/Logo_UNAL.svg" alt="" class="logo-img" loading="lazy"></div>
+        <div class="logo-item" aria-hidden="true"><img src="/__l5e/assets-v1/c89417ae-8166-4831-bea8-8740bc208dae/Logo_IWT.svg" alt="" class="logo-img" loading="lazy"></div>      </div>
+    </div>
+  </div>
+
+  <!-- Selected work (first, before the work experience) -->
+  <section id="cases">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="cases.tag">Selected work</span>
+      <h2 class="section-title" data-i18n="cases.title">Featured Projects</h2>
+    </div>
+
+    <div class="case-filters" role="group" aria-label="Filter case studies">
+      <button type="button" class="filter-chip active" data-filter="all" data-i18n="cases.filterAll" aria-pressed="true">All</button>
+      <button type="button" class="filter-chip" data-filter="mobile" data-i18n="cases.filterMobile" aria-pressed="false">Mobile</button>
+      <button type="button" class="filter-chip" data-filter="web" data-i18n="cases.filterWeb" aria-pressed="false">Web</button>
+      <button type="button" class="filter-chip" data-filter="dashboard" data-i18n="cases.filterDashboard" aria-pressed="false">Dashboard</button>
+    </div>
+
+    <div class="case-studies-grid">
+
+      <!-- Website in development: Harmoni Systems -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/harmoni-systems.jpg" alt="Harmoni Systems website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Smart Home · In Development</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Harmoni Systems</h3>
+          <p class="case-desc" data-i18n="cases.w0">
+            Website for a smart home and automation company: as you scroll, the camera flies through ten 3D models of its systems. In development, not yet in production.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">3D Scroll · Three.js</span>
+          <a href="https://belveragency.com/harmonisystems/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.preview">View Preview</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Website in development: Truss Tech (Belver client) -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/truss-tech.jpg" alt="Truss Tech website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Construction · In Development</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Truss Tech</h3>
+          <p class="case-desc" data-i18n="cases.w5">
+            Website for a roof and floor truss manufacturer in the US: 3D scenes of homes being framed, a page for each market and an online plan submission form. In development, not yet in production.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">3D Scenes · Three.js</span>
+          <a href="https://www.trusstech.com/awesome/trusstech/luisdmonroyr/website/v2/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.preview">View Preview</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Live website: Belver Agency -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/belver-agency.jpg" alt="Belver Agency website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Agency · Live Website</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Belver Agency</h3>
+          <p class="case-desc" data-i18n="cases.w1">
+            Corporate website for a branding and web development agency: scroll-driven scenes, Spanish and English versions, and SEO.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">Web Design · SEO</span>
+          <a href="https://belveragency.com/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.visit">Visit Website</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Live website: F6 Construcciones -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/f6-construcciones.jpg" alt="F6 Construcciones website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Construction · Live Website</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">F6 Construcciones</h3>
+          <p class="case-desc" data-i18n="cases.w2">
+            Website for a waterproofing company: a 3D roof that gets sealed as you scroll, plus a quote calculator and client login.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">3D Scroll · Quote Tool</span>
+          <a href="https://f6construcciones.com/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.visit">Visit Website</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Concept website: HacerK -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/hacerk.jpg" alt="HacerK website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Construction · Concept</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">HacerK</h3>
+          <p class="case-desc" data-i18n="cases.w3">
+            Concept website for a fictional construction brand: a 3D building site that is built floor by floor as you scroll.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">3D Scroll · Concept</span>
+          <a href="https://belveragency.com/hacerk/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.visit">Visit Website</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Live website: CLIQ Influence -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/cliq-influence.jpg" alt="CLIQ Influence website cover" class="case-cover-img" loading="lazy">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Influencer Marketing · Live Website</span>
+            <i data-lucide="globe" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">CLIQ Influence</h3>
+          <p class="case-desc" data-i18n="cases.w4">
+            Website for an influencer marketing and UGC agency, with separate paths for brands and creators, a language switch and SEO.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">Web Design · SEO</span>
+          <a href="https://cliqinfluence.com/" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.visit">Visit Website</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 0: Meli Play -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-meli-play.jpg" alt="Meli Play Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Streaming · UX Challenge</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Meli Play - UX Challenge</h3>
+          <p class="case-desc" data-i18n="cases.p0">
+            Design of a new content rating and recommendation feature for the Mercado Play streaming platform.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">UX/UI · Figma</span>
+          <a href="https://www.behance.net/gallery/254209087/Mercado-Play-UXUI-Design" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 1: RappiEco -->
+      <div class="case-card tech-bracket" data-category="mobile">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-rappi-eco.jpg" alt="RappiEco Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Mobile App · Sustainability</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">RappiEco</h3>
+          <p class="case-desc" data-i18n="cases.p1">
+            Eco-friendly delivery initiative integration, reducing single-use plastics and tracking carbon emissions per order.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">UX Research · Figma</span>
+          <a href="https://www.behance.net/gallery/177661549/UXUI-ECO-Rappi" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 2: HBO Max -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-hbo-max.jpg" alt="HBO Max Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Streaming · Entertainment</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">HBO Max</h3>
+          <p class="case-desc" data-i18n="cases.p2">
+            Content discovery interface redesign and personalized watch-party social experience for LATAM subscribers.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">UI/UX · Prototyping</span>
+          <a href="https://www.behance.net/gallery/178194807/UXUI-HBO-MAX-CASE-STUDY" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 3: Fanbase -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-fanbase.jpg" alt="Fanbase Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Creator Economy · Web3</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Fanbase</h3>
+          <p class="case-desc" data-i18n="cases.p3">
+            Digital platform for music artist monetization, fan subscriptions, and exclusive drop management.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">Product Design · Webflow</span>
+          <a href="https://www.behance.net/gallery/200367583/FanBase-Product-Design-(MVP)" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 4: Gannar -->
+      <div class="case-card tech-bracket" data-category="mobile">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-gannar.jpg" alt="Gannar Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Fintech · Investment</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Gannar</h3>
+          <p class="case-desc" data-i18n="cases.p4">
+            Automated micro-investment and savings application UI designed for millennial & Gen-Z users.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">Mobile UI · Design System</span>
+          <a href="https://www.behance.net/gallery/202417835/Gannar-App-UXUI-Design" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 5: Eatin -->
+      <div class="case-card tech-bracket" data-category="dashboard">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-eatin.jpg" alt="Eatin Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">Foodtech · B2B Dashboard</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Eatin</h3>
+          <p class="case-desc" data-i18n="cases.p5">
+            Cloud kitchen operations management dashboard, streamlining kitchen tickets and supplier ordering.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">Dashboard UX · Data Viz</span>
+          <a href="https://www.behance.net/gallery/179760849/Product-Design-UXUI-eatin" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+      <!-- Project 6: Colegio Virtual Nacional -->
+      <div class="case-card tech-bracket" data-category="web">
+        <div class="case-cover-container">
+          <img src="/site/img/cover-colegio-virtual.jpg" alt="Colegio Virtual Nacional Cover" class="case-cover-img">
+        </div>
+        <div>
+          <div class="case-card-header">
+            <span class="case-badge">EdTech · E-Learning</span>
+            <i data-lucide="folder-git-2" style="color:var(--text-dim); width:18px;"></i>
+          </div>
+          <h3 class="case-title">Colegio Virtual Nacional</h3>
+          <p class="case-desc" data-i18n="cases.p6">
+            E-learning portal redesign focusing on gamified student engagement, parent tracking, and accessible UI.
+          </p>
+        </div>
+        <div class="case-footer">
+          <span class="tech-tag">LMS UX · Web App</span>
+          <a href="https://www.behance.net/gallery/181362791/UXUI-Rediseno-Web-Colegio-Virtual-Nacional" target="_blank" rel="noopener noreferrer" class="case-action"><span data-i18n="cases.view">View Case Study</span> <i data-lucide="arrow-up-right" style="width:14px;"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+
+  <!-- Builder: design and build with AI -->
+  <section id="builder">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="builder.tag">Builder</span>
+      <h2 class="section-title" data-i18n="builder.title">I design it. I also build it.</h2>
+      <p class="builder-lead" data-i18n="builder.lead">Beyond the mockup: I use AI-assisted development (vibe coding) to turn designs into live products, from the interface to the data and the deploy, so ideas get tested with real users in days, not months.</p>
+    </div>
+
+    <div class="builder-grid">
+      <article class="builder-card">
+        <span class="builder-num">01</span>
+        <h3 data-i18n="builder.c1.title">Websites in production</h3>
+        <p data-i18n="builder.c1.desc">Fast, bilingual sites with scroll-driven and 3D interactions and technical SEO, designed, built and published by me.</p>
+        <div class="builder-proof">Harmoni Systems · Belver Agency · F6 Construcciones · HacerK · CLIQ Influence</div>
+      </article>
+      <article class="builder-card">
+        <span class="builder-num">02</span>
+        <h3 data-i18n="builder.c2.title">Internal tools and apps</h3>
+        <p data-i18n="builder.c2.desc">Quote calculators, admin panels with login and user roles, e-signature contracts and commission tracking, connected to a real database.</p>
+        <div class="builder-proof" data-i18n="builder.c2.proof">Next.js · Supabase · Auth and roles</div>
+      </article>
+      <article class="builder-card">
+        <span class="builder-num">03</span>
+        <h3 data-i18n="builder.c3.title">From prompt to deploy</h3>
+        <p data-i18n="builder.c3.desc">Claude Code, Lovable and Figma MCP to go from idea to a working product; GitHub, Vercel and Hostinger to ship and keep iterating.</p>
+        <div class="builder-proof" data-i18n="builder.c3.proof">This portfolio: TanStack Start and Three.js, built with Claude Code</div>
+      </article>
+    </div>
+
+    <div class="builder-flow">
+      <span class="builder-flow-label" data-i18n="builder.flow">How I ship</span>
+      <ol>
+        <li data-i18n="builder.s1">Research</li>
+        <li>Figma</li>
+        <li>Claude Code</li>
+        <li>Supabase</li>
+        <li>GitHub</li>
+        <li data-i18n="builder.s6">Live</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Experience Section (Grouped by Company - Reordered & 6 Companies Balanced Grid) -->
+  <section id="experience">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="exp.tag">Experience</span>
+      <h2 class="section-title" data-i18n="exp.title">Companies & Key Projects</h2>
+    </div>
+
+    <div class="company-timeline">
+      <!-- Company 1: Dentsu -->
+      <div class="company-card tech-bracket">
+        <div class="company-cover-container company-cover-brand">
+          <span class="company-cover-name">dentsu</span>
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>Dentsu</h3>
+            <div class="company-role" data-i18n="exp.c7.role">UX/UI Designer (Freelance)</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c7.period">Nov 2026 – Present</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c7.desc">
+          UX/UI design for client digital products at a global marketing and communications network. Client work is confidential.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="component"></i>
+            <span class="project-item-text" data-i18n="exp.c7.p1">UI components for a client design system: forms, menus and media</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="git-branch"></i>
+            <span class="project-item-text" data-i18n="exp.c7.p2">User flows and interface design for client digital products</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="users"></i>
+            <span class="project-item-text" data-i18n="exp.c7.p3">Design reviews and handoff with client and internal teams</span>
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">Design Systems</span>
+          <span class="tech-tag">UI Components</span>
+          <span class="tech-tag">User Flows</span>
+          <span class="tech-tag">Client Teams</span>
+        </div>
+      </div>
+
+      <!-- Company 2: BELVER Agency -->
+      <div class="company-card tech-bracket clickable-card" data-link="https://belveragency.com/">
+        <div class="company-cover-container company-cover-brand">
+          <img src="/site/img/belver-mark.svg" alt="BELVER Agency logo" class="company-cover-img">
+          <span class="company-cover-name">BELVER Agency</span>
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>BELVER Agency <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c3.role">Product Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c3.period">Aug 2026 – Nov 2026</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c3.desc">
+          Digital product design and development for a marketing agency that creates brands and software, mainly for construction companies in the US and brands in Colombia.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="globe"></i>
+            <span class="project-item-text" data-i18n="exp.c3.p1">Client websites from prototype to production: 3D scroll experiences, bilingual versions and technical SEO</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="code-2"></i>
+            <span class="project-item-text" data-i18n="exp.c3.p2">Internal and client software built with Claude Code, Next.js and Supabase</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="layout-dashboard"></i>
+            <span class="project-item-text" data-i18n="exp.c3.p3">Quoting tools, admin panels with user roles, e-signature contracts and commission tracking</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="server"></i>
+            <span class="project-item-text" data-i18n="exp.c3.p4">Management of sites, domains, email, databases and automated deployments</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c3.impact">
+            <strong>Key Impact:</strong> Launched 3 production websites, 20 SEO landing pages and 5 internal tools in under three months.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">Branding &amp; Software Agency</span>
+          <span class="tech-tag">Claude Code</span>
+          <span class="tech-tag">Next.js</span>
+          <span class="tech-tag">Supabase</span>
+          <span class="tech-tag">Three.js</span>
+          <span class="tech-tag">SEO</span>
+        </div>
+      </div>
+
+      <!-- Company 3: Micrositios S.A.S. -->
+      <div class="company-card tech-bracket clickable-card" data-route="/micrositios">
+        <div class="company-cover-container">
+          <img src="/__l5e/assets-v1/73eb665d-bce8-4364-a6b5-4e165e57091b/Logo_MS.svg" alt="Micrositios S.A.S. Cover" class="company-cover-img">
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>Micrositios S.A.S. <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c4.role">UX/UI Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c4.period">Feb 2026 – Jul 2026</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c4.desc">
+          User experience design for high-traffic Colombian Government websites: Transmilenio and Unicolmayor.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="figma"></i>
+            <span class="project-item-text" data-i18n="exp.c4.p1">Mid and high-fidelity interactive prototyping</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="smartphone"></i>
+            <span class="project-item-text" data-i18n="exp.c4.p2">Responsive Desktop & Mobile design architecture</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="eye"></i>
+            <span class="project-item-text" data-i18n="exp.c4.p3">Visibility improvements for long-form educational content</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c4.impact">
+            <strong>Key Impact:</strong> Redesigned lateral menu systems for Transmilenio & Unicolmayor government portals, reducing user scrolling by 68%.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">Gov Web Design</span>
+          <span class="tech-tag">High-Fidelity Prototyping</span>
+          <span class="tech-tag">Mobile & Desktop</span>
+          <span class="tech-tag">UX Architecture</span>
+        </div>
+      </div>
+
+      <!-- Company 4: SEOS Energy -->
+      <div class="company-card tech-bracket clickable-card" data-route="/seos-energy">
+        <div class="company-cover-container">
+          <img src="/__l5e/assets-v1/e8234cb6-d85b-4a25-b401-1c70c13809ec/Logo_SEOS.svg" alt="SEOS Energy Cover" class="company-cover-img">
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>SEOS Energy <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c1.role">Product Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c1.period">Sep 2023 – Jan 2026</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c1.desc">
+          Design and improvement of a digital platform for solar energy systems financing.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="target"></i>
+            <span class="project-item-text" data-i18n="exp.c1.p1">Design Strategy & Product Launch</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="layers"></i>
+            <span class="project-item-text" data-i18n="exp.c1.p2">End-to-end digital product design</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="monitor"></i>
+            <span class="project-item-text" data-i18n="exp.c1.p3">UX/UI design for Desktop & Mobile</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c1.impact">
+            <strong>Key Impact:</strong> Reduced customer support tickets by 55% while maintaining operations with only 20% of the original Product/Tech team size.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">Fintech / Cleantech</span>
+          <span class="tech-tag">End-to-End Product</span>
+          <span class="tech-tag">Design Strategy</span>
+          <span class="tech-tag">Support Ticket Reduction</span>
+        </div>
+      </div>
+
+      <!-- Company 5: Rentek -->
+      <div class="company-card tech-bracket clickable-card" data-route="/rentek">
+        <div class="company-cover-container">
+          <img src="/__l5e/assets-v1/82bf9a32-2974-486b-9f32-1a37bd9c58b6/Logo_RT.svg" alt="Rentek Cover" class="company-cover-img">
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>Rentek <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c2.role">UX/UI Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c2.period">Oct 2024 – Feb 2025</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c2.desc">
+          Renting simulator redesign and full corporate website redesign (rentek.com.co) built on Webflow.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="globe"></i>
+            <span class="project-item-text" data-i18n="exp.c2.p1">Corporate website redesign & implementation on Webflow</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="bar-chart-2"></i>
+            <span class="project-item-text" data-i18n="exp.c2.p2">Copy and visual assets optimized for the financial product portfolio</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="sliders"></i>
+            <span class="project-item-text" data-i18n="exp.c2.p3">Renting simulator redesign for desktop & mobile</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c2.impact">
+            <strong>Key Impact:</strong> Increased lead capture by 30% compared to the previous simulator design.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">Webflow</span>
+          <span class="tech-tag">Loan Simulator</span>
+          <span class="tech-tag">B2B & B2C</span>
+          <span class="tech-tag">UX Benchmarking</span>
+        </div>
+      </div>
+
+      <!-- Company 6: Universidad Nacional de Colombia -->
+      <div class="company-card tech-bracket clickable-card" data-route="/unal">
+        <div class="company-cover-container">
+          <img src="/__l5e/assets-v1/b541f544-0665-481a-90f7-149e7d213fb7/Logo_UNAL.svg" alt="UNAL Cover" class="company-cover-img">
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>Universidad Nacional de Colombia <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c5.role">UX/UI Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c5.period">Oct 2022 – Sep 2023</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c5.desc">
+          WordPress maintenance and digital pieces for the UNAL Alumni Program portal.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="pen-tool"></i>
+            <span class="project-item-text" data-i18n="exp.c5.p1">Website design & low-code maintenance on WordPress</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="file-text"></i>
+            <span class="project-item-text" data-i18n="exp.c5.p2">UX copywriting & visual assets for institutional portal</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="refresh-cw"></i>
+            <span class="project-item-text" data-i18n="exp.c5.p3">Complete re-branding of the Alumni Portal</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c5.impact">
+            <strong>Key Impact:</strong> Reduced Home page bounce rate by 25% and boosted readership of "Soy Egresado" magazine articles by 15%.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">WordPress</span>
+          <span class="tech-tag">Re-branding</span>
+          <span class="tech-tag">Copywriting</span>
+          <span class="tech-tag">EdTech</span>
+        </div>
+      </div>
+
+      <!-- Company 7: I Wanna Travel -->
+      <div class="company-card tech-bracket clickable-card" data-route="/i-wanna-travel">
+        <div class="company-cover-container">
+          <img src="/__l5e/assets-v1/c89417ae-8166-4831-bea8-8740bc208dae/Logo_IWT.svg" alt="I Wanna Travel Cover" class="company-cover-img">
+        </div>
+
+        <div class="company-header">
+          <div class="company-info">
+            <h3>I Wanna Travel <i data-lucide="external-link" style="width:16px; color:var(--text-dim)"></i></h3>
+            <div class="company-role" data-i18n="exp.c6.role">Web Designer</div>
+          </div>
+          <span class="company-period" data-i18n="exp.c6.period">Jan 2022 – Sep 2022</span>
+        </div>
+
+        <p class="company-desc" data-i18n="exp.c6.desc">
+          Web experience design for a boutique travel agency specializing in international tour packages and custom itineraries.
+        </p>
+
+        <div class="projects-subgrid">
+          <div class="project-item">
+            <i data-lucide="compass"></i>
+            <span class="project-item-text" data-i18n="exp.c6.p1">Interactive UI design for tour catalogs and destination guides</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="credit-card"></i>
+            <span class="project-item-text" data-i18n="exp.c6.p2">Optimization of the online booking & digital payment funnel</span>
+          </div>
+          <div class="project-item">
+            <i data-lucide="image"></i>
+            <span class="project-item-text" data-i18n="exp.c6.p3">Visual storytelling and brand asset design for travel experiences</span>
+          </div>
+        </div>
+
+        <div class="company-impact">
+          <i data-lucide="trophy"></i>
+          <div class="impact-text" data-i18n="exp.c6.impact">
+            <strong>Key Impact:</strong> Increased direct booking conversions by 28% and reduced checkout cart abandonment rate.
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tech-tag">TravelTech</span>
+          <span class="tech-tag">Booking Engine</span>
+          <span class="tech-tag">E-Commerce UX</span>
+          <span class="tech-tag">Visual Identity</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+<!-- Profile Section -->
+  <section id="profile">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="profile.tag">About</span>
+      <h2 class="section-title" data-i18n="profile.title">Strategic Design & Execution</h2>
+    </div>
+
+    <div class="profile-grid">
+      <div class="profile-card tech-bracket">
+        <!-- Photo Crop -->
+        <div class="profile-avatar-wrapper">
+          <img src="/__l5e/assets-v1/cb739edb-5150-4557-a134-3bd12f0cf5e6/luis-monroy.jpg" alt="Luis Monroy" class="profile-avatar">
+          <div class="profile-avatar-info">
+            <h4>Luis Monroy</h4>
+            <p data-i18n="profile.subtitle">Product Designer & UX/UI Designer</p>
+          </div>
+        </div>
+
+        <p class="profile-text" data-i18n="profile.p1">
+          Digital Product Designer with <strong>over 4 years of experience</strong> creating highly functional, user-centric experiences across financial, artistic, educational, medical, and technology industries.
+        </p>
+        <p class="profile-text" data-i18n="profile.p2">
+          Specialized in <strong>user research, ideation, prototyping, and strategic product design</strong>. In recent projects, I have optimized critical conversion and user satisfaction metrics through rigorous data-backed design iterations.
+        </p>
+        <p class="profile-text" data-i18n="profile.p3">
+          Driven by delivering both <strong>quantitative and qualitative results</strong> that empower users and accelerate business growth.
+        </p>
+      </div>
+
+      <div class="profile-card philosophy-card">
+        <h4 class="philosophy-title" data-i18n="profile.focusTitle">Design philosophy</h4>
+        <ul class="philosophy-list">
+          <li><span data-i18n="profile.f1">Data-Informed UX — Research & analytics over assumptions.</span></li>
+          <li><span data-i18n="profile.f2">Vibe Coding & Modern Workflows — Accelerating delivery with AI & low-code tools.</span></li>
+          <li><span data-i18n="profile.f3">End-to-End Ownership — From user discovery to production UI and metric tracking.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section (Skills & Tools) -->
+  <section id="capabilities">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="caps.tag">Capabilities</span>
+      <h2 class="section-title" data-i18n="caps.title">Skills & Toolkit</h2>
+    </div>
+
+    <div class="caps-grid">
+      <!-- Skills -->
+      <div class="caps-card tech-bracket">
+        <h3 class="caps-title"><i data-lucide="sparkles"></i> <span data-i18n="caps.skillsTitle">Skills & Methodologies</span></h3>
+        <div class="skills-list">
+          <span class="skill-pill">Vibe Coding</span>
+          <span class="skill-pill">UX Research</span>
+          <span class="skill-pill">A/B Testing</span>
+          <span class="skill-pill">Agile / Scrum</span>
+          <span class="skill-pill">Interaction Design</span>
+          <span class="skill-pill">User Interviews</span>
+          <span class="skill-pill">Surveys</span>
+          <span class="skill-pill">Customer Journeys</span>
+          <span class="skill-pill">Automation</span>
+          <span class="skill-pill">KPIs & OKRs</span>
+          <span class="skill-pill">AI Prompting</span>
+          <span class="skill-pill">UX Copywriting</span>
+          <span class="skill-pill">Prototyping</span>
+          <span class="skill-pill">English B2</span>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="caps-card tech-bracket">
+        <h3 class="caps-title"><i data-lucide="wrench"></i> <span data-i18n="caps.toolsTitle">Tools & Stack</span></h3>
+        
+        <div class="tool-group">
+          <div class="tool-group-name" data-i18n="tools.design">Design & Prototyping</div>
+          <div class="tools-tags">
+            <span class="tool-chip">Figma</span>
+            <span class="tool-chip">Claude Design</span>
+            <span class="tool-chip">Framer</span>
+            <span class="tool-chip">Sketch</span>
+            <span class="tool-chip">Adobe Suite</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <div class="tool-group-name" data-i18n="tools.dev">Code, Low-Code & AI</div>
+          <div class="tools-tags">
+            <span class="tool-chip">Claude Code</span>
+            <span class="tool-chip">Figma Make</span>
+            <span class="tool-chip">Cursor</span>
+            <span class="tool-chip">Webflow</span>
+            <span class="tool-chip">Lovable</span>
+            <span class="tool-chip">Vercel</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <div class="tool-group-name" data-i18n="tools.automation">Automation & Operations</div>
+          <div class="tools-tags">
+            <span class="tool-chip">N8N</span>
+            <span class="tool-chip">Make</span>
+            <span class="tool-chip">Jira</span>
+            <span class="tool-chip">Supabase</span>
+            <span class="tool-chip">MongoDB</span>
+            <span class="tool-chip">GCP (Google Cloud)</span>
+            <span class="tool-chip">Hubspot</span>
+            <span class="tool-chip">Monday</span>
+            <span class="tool-chip">Odoo</span>
+            <span class="tool-chip">Salesforce</span>
+          </div>
+        </div>
+
+        <div class="tool-group">
+          <div class="tool-group-name" data-i18n="tools.analytics">Research, Analytics & AI</div>
+          <div class="tools-tags">
+            <span class="tool-chip">Maze</span>
+            <span class="tool-chip">Optimal Workshop</span>
+            <span class="tool-chip">Clarity</span>
+            <span class="tool-chip">GA4</span>
+            <span class="tool-chip">Hotjar</span>
+            <span class="tool-chip">Amplitude</span>
+            <span class="tool-chip">Perplexity</span>
+            <span class="tool-chip">GPT</span>
+            <span class="tool-chip">Gemini</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact">
+    <div class="contact-wrapper">
+      <div>
+        <span class="section-tag" data-i18n="contact.tag">Contact</span>
+        <h2 class="contact-heading" data-i18n="contact.heading">Let's build digital products that make an impact.</h2>
+      </div>
+
+      <div class="contact-links">
+        <a href="mailto:luisdmonroyr@gmail.com" class="contact-item">
+          <i data-lucide="mail"></i>
+          <span>luisdmonroyr@gmail.com</span>
+        </a>
+        <button type="button" class="contact-item copy-email" id="copyEmail" data-email="luisdmonroyr@gmail.com">
+          <i data-lucide="copy"></i>
+          <span data-i18n="contact.copyEmail">Copy email</span>
+        </button>
+        <a href="tel:+573004735444" class="contact-item">
+          <i data-lucide="phone"></i>
+          <span>(+57) 300 473 5444</span>
+        </a>
+        <a href="https://www.linkedin.com/in/luis-monroy-27a1501b9/" target="_blank" rel="noopener" class="contact-item">
+          <i data-lucide="linkedin"></i>
+          <span>LinkedIn Profile</span>
+        </a>
+        <a href="/site/cv/CV_Luis-Monroy_EN_PD-2026.pdf" id="cvDownload" download class="btn-primary cv-btn">
+          <i data-lucide="download"></i>
+          <span data-i18n="contact.cv">Download CV</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Luis Monroy — Product & UX/UI Designer</span>
+      <span>Bogotá, Colombia</span>
+    </div>
+  </footer>
+
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite" data-i18n="contact.copied">Copied</div>
+
+  <!-- Coming soon modal -->
+  <div class="soon-overlay" id="soonModal" role="dialog" aria-modal="true" aria-labelledby="soonTitle">
+    <div class="soon-box tech-bracket">
+      <i data-lucide="hammer"></i>
+      <h3 id="soonTitle" data-i18n="soon.title">Case study in progress</h3>
+      <p data-i18n="soon.desc">This item is currently being updated. Come back soon to see the full case study.</p>
+      <button type="button" class="soon-close" id="soonClose" data-i18n="soon.close">Got it</button>
+    </div>
+  </div>
+
+  <!-- Showreel popup (rendered from code: G:/David/Trabajo/Video Portafolio/src/reel.html) -->
+  <dialog class="intro-dialog" id="introDialog" aria-label="Showreel: product design and development work by Luis Monroy">
+    <button type="button" class="intro-close" id="introClose" aria-label="Close">&times;</button>
+    <video id="introVideo" controls muted playsinline preload="none" poster="/site/video/intro-poster.jpg"></video>
+  </dialog>
