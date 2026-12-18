@@ -51,8 +51,8 @@
         "exp.c2.impact": "<strong>Key Impact:</strong> Increased lead capture by 30% compared to the previous simulator design.",
 
         "exp.c3.role": "Product Designer",
-        "exp.c3.period": "Aug 2026 – Present",
-        "exp.c3.desc": "Digital product design and development for a marketing agency that creates brands and software for companies in Colombia and the US.",
+        "exp.c3.period": "Aug 2026 – Nov 2026",
+        "exp.c3.desc": "Digital product design and development for a marketing agency that creates brands and software, mainly for construction companies in the US and brands in Colombia.",
         "exp.c3.p1": "Client websites from prototype to production: 3D scroll experiences, bilingual versions and technical SEO",
         "exp.c3.p2": "Internal and client software built with Claude Code, Next.js and Supabase",
         "exp.c3.p3": "Quoting tools, admin panels with user roles, e-signature contracts and commission tracking",
@@ -82,6 +82,13 @@
         "exp.c6.p2": "Optimization of the online booking & digital payment funnel",
         "exp.c6.p3": "Visual storytelling and brand asset design for travel experiences",
         "exp.c6.impact": "<strong>Key Impact:</strong> Increased direct booking conversions by 28% and reduced checkout cart abandonment rate.",
+
+        "exp.c7.role": "UX/UI Designer (Freelance)",
+        "exp.c7.period": "Nov 2026 – Present",
+        "exp.c7.desc": "UX/UI design for client digital products at a global marketing and communications network. Client work is confidential.",
+        "exp.c7.p1": "UI components for a client design system: forms, menus and media",
+        "exp.c7.p2": "User flows and interface design for client digital products",
+        "exp.c7.p3": "Design reviews and handoff with client and internal teams",
 
         "builder.tag": "Builder",
         "builder.title": "I design it. I also build it.",
@@ -202,8 +209,8 @@
         "exp.c2.impact": "<strong>Impacto Clave:</strong> Aumentamos la captación de leads en un 30% en comparación con el simulador anterior.",
 
         "exp.c3.role": "Product Designer",
-        "exp.c3.period": "Ago 2026 – Actualidad",
-        "exp.c3.desc": "Diseño y desarrollo de productos digitales para una agencia de marketing que crea marcas y software para empresas en Colombia y EE. UU.",
+        "exp.c3.period": "Ago 2026 – Nov 2026",
+        "exp.c3.desc": "Diseño y desarrollo de productos digitales para una agencia de marketing que crea marcas y software, sobre todo para empresas de construcción en EE. UU. y marcas en Colombia.",
         "exp.c3.p1": "Sitios web de clientes del prototipo a producción: experiencias 3D con scroll, versiones bilingües y SEO técnico",
         "exp.c3.p2": "Software interno y para clientes construido con Claude Code, Next.js y Supabase",
         "exp.c3.p3": "Cotizadores, paneles de administración con roles, contratos con firma electrónica y seguimiento de comisiones",
@@ -233,6 +240,13 @@
         "exp.c6.p2": "Optimización del embudo de reserva y pago digital",
         "exp.c6.p3": "Diseño visual y narrativo de experiencias de viaje",
         "exp.c6.impact": "<strong>Impacto Clave:</strong> Aumentó la conversión de reservas directas en un 28% y redujo la tasa de abandono del proceso de compra.",
+
+        "exp.c7.role": "Diseñador UX/UI (Freelance)",
+        "exp.c7.period": "Nov 2026 – Actualidad",
+        "exp.c7.desc": "Diseño UX/UI de productos digitales para clientes de una red global de marketing y comunicaciones. El trabajo con clientes es confidencial.",
+        "exp.c7.p1": "Componentes de UI para el sistema de diseño de un cliente: formularios, menús y multimedia",
+        "exp.c7.p2": "Flujos de usuario y diseño de interfaces para productos digitales de clientes",
+        "exp.c7.p3": "Socialización de diseño y entregas con equipos del cliente e internos",
 
         "builder.tag": "Builder",
         "builder.title": "Lo diseño. Y también lo construyo.",
